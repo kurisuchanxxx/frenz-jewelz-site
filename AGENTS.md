@@ -7,7 +7,7 @@ Frenz Jewelz, e-commerce di gioielli (Ctrl Studio per FRENZ). Leggi README.md pe
 - Dataset privato: leggere sempre con il client di `src/lib/sanity.ts`.
 - Prezzi in centesimi interi. Disponibilità solo da `src/lib/availability.ts`. Il checkout ricalcola tutto lato server.
 - Testi del sito e dello Studio in italiano.
-- Font titoli Aerosoldier: il file sta in `font-da-licenziare/aerosoldier.woff2`, fuori da git (repo pubblico) e fuori da `public/`, quindi non va online e il sito ricade su Sedgwick Ave Display. **Spostalo in `public/fonts/` solo quando FRENZ ha comprato la licenza Commercial** (mansgreback.com).
+- Font titoli: Science Gothic (`@fontsource-variable/science-gothic`, licenza OFL, gratuito per uso commerciale). Aerosoldier è stato scartato: era solo per uso personale. Il file resta in `font-da-licenziare/`, fuori da git e dal sito.
 - Verifica: `npm run check`, `npm run build`, e in `/sanity` `npx tsc --noEmit` + `npx sanity schema validate`.
 
 ## Development

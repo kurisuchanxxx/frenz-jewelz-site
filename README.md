@@ -157,11 +157,12 @@ Eventi e-commerce inviati: `view_item` (scheda prodotto), `add_to_cart`, `begin_
 
 Proprietà GA4: stream web "Frenz Jewelz", ID di misurazione `G-TDXK9B0YNM` (in `.env.production`, file fuori da git). Impostazioni da tenere: conservazione dati a 14 mesi, Google Signals spento, FRENZ amministratore. Da fare quando si attiva GA: aggiornare cookie policy e privacy policy in Sanity (GA, Google come responsabile, trasferimento negli USA con Data Privacy Framework). Per le vendite vere fanno fede Stripe e gli ordini in Sanity.
 
-## Font dei titoli
+## Font
 
-Aerosoldier di Måns Grebäck, versione Regular, ridotta ai caratteri latini e convertita in WOFF2 (~165 KB). È un font a pagamento: il file **non è nel repository** (pubblico). Finché manca la licenza sta in `font-da-licenziare/aerosoldier.woff2` (ignorata da git, fuori da `public/`, quindi non va online); con la licenza si sposta in `public/fonts/` sul computer di chi fa il deploy. Per l'uso sul sito serve la licenza **Commercial** (fino a 10.000 visualizzazioni di pagina al mese). Senza il file, i titoli usano Sedgwick Ave Display (Google Fonts, gratuito).
-
-Stato licenza: **da acquistare** (05/11/2026).
+- **Titoli**: Science Gothic (Google Fonts, licenza OFL: gratuito anche per uso commerciale), caricato da `@fontsource-variable/science-gothic`.
+- **Testi**: Helvetica Neue / Arial di sistema.
+- **Favicon FJ**: disegnata con Sedgwick Ave Display (OFL), solo nelle immagini delle icone.
+- Aerosoldier (Måns Grebäck) è stato provato e scartato: la versione scaricata è solo per uso personale. Il file è in `font-da-licenziare/`, fuori da git e dal sito.
 
 ## Chi gestisce cosa (handoff a FRENZ)
 
